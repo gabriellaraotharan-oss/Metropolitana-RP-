@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portal oficial da Metropolitana RP: processos, código penal, carteira de identidade, jornal, procurados, vagas e eventos.">
+<meta name="theme-color" content="#050506">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Metropolitana RP – Portal Oficial">
+<meta property="og:description" content="Consulte processos, carteiras, penalidades e o jornal da cidade no Emergency Hamburg.">
+<title>Metropolitana RP – Portal Oficial</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--gold:#e7b84b;--gold2:#fff0b3;--ink:#f1ece0;--mute:#a8a293;--line:rgba(231,184,75,.4);--bad:#e0675c;--ok:#6fcf97;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;color:var(--ink);font:18px/1.5 Rajdhani,"Segoe UI",system-ui,sans-serif;background:radial-gradient(1100px 520px at 15% -10%,rgba(255,255,255,.09),transparent 60%),#050506;min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#050506;z-index:20}
+.marble{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.8;pointer-events:none}
+h1,h2,h3,.logo{font-family:Orbitron,"Segoe UI",system-ui,sans-serif;font-weight:700;letter-spacing:.04em}
+header{padding:26px 18px 14px;text-align:center}
+.logo{font-size:clamp(1.5rem,6vw,2.4rem);background:linear-gradient(180deg,var(--gold2),var(--gold) 60%,#a9791f);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px rgba(231,184,75,.35)}
+header p{margin:4px 0 0;color:var(--mute)}
+#navw{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(5,5,6,.9);backdrop-filter:blur(8px);border-block:1px solid var(--line)}nav{overflow-x:auto;white-space:nowrap;text-align:center}#sub{border-top:1px solid rgba(231,184,75,.18)}#sub a{font-size:.95rem;padding:8px 14px}
+nav a{display:inline-block;padding:13px 15px;color:var(--mute);text-decoration:none;font-weight:600;border-bottom:2px solid transparent}
+nav a.on{color:var(--gold);border-color:var(--gold);text-shadow:0 0 12px rgba(231,184,75,.6)}
+main{max-width:880px;margin:0 auto;padding:24px 14px 60px}
+section{display:none}section.on{display:block}
+h2{font-size:1.4rem;margin:0 0 4px;color:var(--gold2)}
+.sub{color:var(--mute);margin:0 0 18px}
+.panel{background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,0) 38%),rgba(10,10,12,.88);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 0 28px rgba(231,184,75,.1),inset 0 1px 0 rgba(255,255,255,.12)}
+.panel h3{margin:0 0 6px;font-size:1.05rem;color:var(--gold2)}
+.meta{color:var(--mute);font-size:.92rem}
+label{display:block;font-weight:600;margin-top:10px;color:var(--gold2);font-size:.95rem}
+input,select,textarea{width:100%;padding:11px 12px;margin-top:4px;border-radius:9px;border:1px solid var(--line);background:rgba(0,0,0,.55);color:var(--ink);font:inherit}
+textarea{min-height:100px;resize:vertical}
+button{margin-top:12px;padding:11px 20px;border-radius:9px;border:1px solid var(--gold);background:linear-gradient(180deg,#f3cd6a,#b8862a);color:#1a1204;font:700 1rem Rajdhani,system-ui,sans-serif;cursor:pointer;box-shadow:0 0 18px rgba(231,184,75,.35)}
+button.g{background:transparent;color:var(--gold);box-shadow:none}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.row{display:flex;gap:8px;align-items:flex-end}.row>div{flex:1}
+.chk label{display:inline-flex;gap:6px;align-items:center;margin:6px 14px 0 0;font-weight:400;color:var(--ink)}.chk input{width:auto;margin:0}
+.hero{padding:30px 20px;text-align:center}
+.hero h2{font-size:1.7rem}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 10px;border:1px solid currentColor;border-radius:99px;color:var(--gold)}
+.tag.r{color:var(--bad)}.tag.ok{color:var(--ok)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:620px;background:rgba(10,10,12,.88)}
+th,td{text-align:left;padding:11px 13px;border-bottom:1px solid rgba(231,184,75,.18);font-size:.97rem;vertical-align:top}
+th{color:var(--gold);font-family:Orbitron,system-ui,sans-serif;font-size:.74rem}
+a.lk{color:var(--gold);cursor:pointer;text-decoration:underline}
+/* folha do processo */
+.doc{background:#f6f1e3;color:#201a10;font:17px/1.6 Georgia,"Times New Roman",serif;border-radius:4px;padding:26px 22px;margin:14px 0;box-shadow:0 0 0 1px #c9b98a,0 10px 40px rgba(0,0,0,.7),0 0 36px rgba(231,184,75,.25);position:relative}
+.doc::before{content:"";position:absolute;inset:8px;border:1px solid #b79c58;pointer-events:none}
+.doc h3{font-family:Georgia,serif;text-align:center;letter-spacing:.12em;margin:0;color:#201a10;font-size:1.05rem}
+.doc .n{font:700 1.5rem Orbitron,system-ui,sans-serif;text-align:center;margin:8px 0 2px;color:#7a5a12}
+.doc .st{text-align:center;margin-bottom:12px}
+.doc h4{margin:18px 0 4px;font-size:.95rem;letter-spacing:.08em;border-bottom:1px solid #b79c58;color:#5a430d}
+.doc dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:10px 0}.doc dt{font-weight:700}.doc dd{margin:0}
+.doc p{margin:6px 0;text-align:justify}
+.doc ol{padding-left:0;list-style:none;border-left:2px solid #b79c58;margin-left:6px}.doc li{padding:0 0 10px 14px}
+.doc .sig{margin-top:26px;text-align:center;font-style:italic}
+.doc .tag{color:#7a5a12}.doc .tag.r{color:#9b2c22}.doc .tag.ok{color:#1d6b3f}
+/* video */
+.tv{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--gold);background:radial-gradient(circle at 30% 30%,#2a2210,#050506 70%);display:flex;align-items:center;justify-content:center;padding:6%;text-align:center;box-shadow:0 0 30px rgba(231,184,75,.25)}
+.tv .live{position:absolute;top:10px;left:12px;font:700 .8rem Orbitron,system-ui,sans-serif;color:var(--bad)}
+.cap{font-size:clamp(1.05rem,3.6vw,1.7rem);font-weight:600;animation:in .6s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.lt{position:absolute;left:0;bottom:36px;background:linear-gradient(90deg,var(--gold),#b8862a);color:#1a1204;padding:3px 16px 3px 12px;font-weight:700;font-size:.9rem}
+.bar{position:absolute;left:0;right:0;bottom:24px;height:5px;background:rgba(255,255,255,.12)}.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .5s}
+
+.tv{min-height:240px;padding:8% 6% 14%}
+.tv::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(231,184,75,.22),transparent 45%),radial-gradient(circle at 80% 70%,rgba(255,255,255,.08),transparent 40%);background-size:160% 160%;animation:pan 12s ease-in-out infinite alternate}
+@keyframes pan{to{background-position:100% 100%}}
+.ct{position:relative}
+.live u{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--bad);margin-right:6px;animation:pl 1.2s infinite}
+@keyframes pl{50%{opacity:.25}}
+.cn{position:absolute;top:10px;right:12px;font:.8rem Orbitron,system-ui,sans-serif;color:var(--gold)}
+.ch{font:700 .85rem Orbitron,system-ui,sans-serif;color:var(--gold);margin-bottom:8px;letter-spacing:.12em}
+.tk{position:absolute;left:0;right:0;bottom:0;height:24px;background:#000;border-top:1px solid var(--gold);overflow:hidden;font-size:.82rem;line-height:24px;white-space:nowrap}
+.tk span{display:inline-block;padding-left:100%;animation:tkr 18s linear infinite}
+@keyframes tkr{to{transform:translateX(-100%)}}
+.mast{text-align:center;border-block:3px double var(--gold);padding:10px 0;margin-bottom:16px}
+.mast b{display:block;font:700 clamp(1.5rem,7vw,2.5rem) Georgia,serif;letter-spacing:.14em;color:var(--gold2)}
+.mast small{color:var(--mute)}
+.hd{border-color:var(--gold);box-shadow:0 0 36px rgba(231,184,75,.25)}.hd h3{font-size:1.3rem}
+.chat{display:flex;flex-direction:column;gap:8px;height:340px;overflow-y:auto;padding:4px 2px 8px}
+.bb{max-width:84%;padding:9px 13px;border-radius:14px 14px 14px 4px;background:rgba(255,255,255,.08);border:1px solid rgba(231,184,75,.2)}
+.bb.v{align-self:flex-end;background:linear-gradient(180deg,#f3cd6a,#b8862a);color:#1a1204;border-radius:14px 14px 4px 14px}
+.bb.a{border-color:var(--gold);box-shadow:0 0 14px rgba(231,184,75,.2)}
+.bb small{display:block;opacity:.7;font-size:.75rem}
+.chips button{margin:4px 6px 0 0;padding:6px 12px;font-size:.9rem}
+
+.btn{display:inline-block;text-decoration:none;margin:12px 8px 0 0;padding:11px 20px;border-radius:9px;border:1px solid var(--gold);background:linear-gradient(180deg,#f3cd6a,#b8862a);color:#1a1204;font-weight:700;box-shadow:0 0 18px rgba(231,184,75,.35)}
+.btn.d{background:#5865f2;color:#fff;border-color:#9aa3ff;box-shadow:0 0 18px rgba(88,101,242,.5)}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.gr a{color:inherit;text-decoration:none}.gr .panel{margin:0}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;text-align:center}.st b{display:block;font:700 1.6rem Orbitron,system-ui,sans-serif;color:var(--gold2)}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 14px}.tabs button{margin:0;padding:8px 14px;flex:none}
+.idc{max-width:540px;margin:14px auto;border-radius:18px;padding:16px 18px;position:relative;overflow:hidden;background:linear-gradient(135deg,#0b0b0d,#1d1810 55%,#0b0b0d);border:1px solid var(--gold);box-shadow:0 0 30px rgba(231,184,75,.3),inset 0 1px 0 rgba(255,255,255,.15)}
+.idc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(231,184,75,.18) 44%,rgba(255,255,255,.16) 50%,transparent 62%);pointer-events:none}
+.idh{display:flex;justify-content:space-between;gap:8px;font:700 .68rem Orbitron,system-ui,sans-serif;color:var(--gold);letter-spacing:.08em;border-bottom:1px solid var(--line);padding-bottom:8px}
+.idb{display:flex;gap:14px;margin-top:12px}
+.ph{flex:0 0 92px;height:116px;border-radius:10px;border:1px solid var(--gold);background:radial-gradient(circle at 50% 35%,#3a2f12,#0b0b0d);display:flex;align-items:center;justify-content:center;font:700 2rem Orbitron,system-ui,sans-serif;color:var(--gold2)}
+.idf{flex:1;display:grid;grid-template-columns:max-content 1fr;gap:2px 10px;font-size:.95rem;align-content:start;margin:0}.idf dt{color:var(--mute);font-size:.8rem}.idf dd{margin:0;font-weight:600}
+.idn{margin-top:12px;font:700 1.05rem Orbitron,system-ui,sans-serif;color:var(--gold2);letter-spacing:.14em;display:flex;align-items:center;gap:10px}
+.chip{width:34px;height:26px;border-radius:5px;background:linear-gradient(135deg,#f3cd6a,#8c6418);display:inline-block}
+.mrz{font:.78rem monospace;color:var(--mute);letter-spacing:.1em;word-break:break-all;margin-top:12px}
+.tl{animation:in .6s}.tl b{color:var(--gold)}
+.sm{margin:0 0 0 6px;padding:3px 10px;font-size:.85rem}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:0 14px 30px}
+@media (prefers-reduced-motion:reduce){.cap,.tv::before,.tk span,.live u{animation:none}}
+</style>
+</head>
+<body>
+<svg class="marble" aria-hidden="true"><defs><filter id="m" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .011" numOctaves="5" seed="11"/><feColorMatrix type="matrix" values="0 0 0 0 .91 0 0 0 0 .72 0 0 0 0 .29 1 0 0 0 0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 0 0 .1 1 .1 0 0 0 0 0 0"/></feComponentTransfer><feGaussianBlur stdDeviation=".7" result="v"/><feGaussianBlur in="v" stdDeviation="4" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="v"/></feMerge></filter></defs><rect width="100%" height="100%" filter="url(#m)"/></svg>
+
+<header><div class="logo">METROPOLITANA RP</div><p>Portal oficial · Emergency Hamburg</p></header>
+<div id="navw"><nav id="nav" aria-label="Tópicos"></nav><nav id="sub" aria-label="Subtópicos"></nav></div>
+<main>
+
+<section id="inicio">
+<div class="panel hero"><h2>Justiça e informação da cidade</h2><p class="sub">Consulte seu processo com os 6 dígitos, leia o jornal e confira as penalidades aplicadas.</p>
+<div class="row" style="max-width:420px;margin:auto"><div><input id="hq" inputmode="numeric" maxlength="6" placeholder="Nº do processo (6 dígitos)" aria-label="Número do processo"></div><button id="hb" style="margin-top:0">Consultar</button></div></div>
+<div class="panel"><h3>Painel da cidade</h3><div class="st" id="pc"></div><a class="btn d" id="bd" target="_blank" rel="noopener">Entrar no Discord</a><a class="btn" id="bj" target="_blank" rel="noopener">Jogar no Roblox</a></div>
+<div class="gr" style="margin-bottom:14px"><a href="#processos"><div class="panel"><h3>Justiça</h3><p class="meta">Processos, Código Penal e penalidades.</p></div></a><a href="#carteira"><div class="panel"><h3>Cidadania</h3><p class="meta">Consulte carteiras de identidade.</p></div></a><a href="#eventos"><div class="panel"><h3>Cidade</h3><p class="meta">Eventos e equipe.</p></div></a><a href="#jornal"><div class="panel"><h3>Imprensa</h3><p class="meta">Jornal e reportagens.</p></div></a><a href="#contato"><div class="panel"><h3>Atendimento</h3><p class="meta">Chat com a administração.</p></div></a></div>
+<div id="pe"></div><h2>Últimas do jornal</h2><div id="hn"></div>
+</section>
+
+<section id="processos">
+<h2>Consulta de processos</h2><p class="sub">Digite os 6 dígitos informados pela administração.</p>
+<div class="row"><div><input id="pq" inputmode="numeric" maxlength="6" placeholder="000000" aria-label="Número do processo"></div><button id="pb" style="margin-top:0">Consultar</button></div>
+<div id="pr"></div>
+</section>
+
+<section id="jornal">
+<div class="mast"><b>O METROPOLITANO</b><small id="ed"></small></div>
+<div id="jl"></div>
+</section>
+
+<section id="penalidades">
+<h2>Penalidades aplicadas</h2><p class="sub">Registro público de punições. Busque por nick.</p>
+<input id="sq" type="search" placeholder="Buscar nick ou infração" aria-label="Buscar">
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>Nick</th><th>Infração</th><th>Penalidade</th><th>Data</th><th>Processo</th><th>Situação</th></tr></thead><tbody id="pt"></tbody></table></div>
+</section>
+
+<section id="contato"><h2>Atendimento</h2><p class="sub">Converse com a administração. Respondemos aqui mesmo.</p><div id="ct"></div></section>
+
+<section id="codigo"><h2>Código Penal</h2><p class="sub">Leis de Metropolitana RP. Toda pena é em tempo: prisão ou banimento.</p><div class="tabs"><button data-ct="art">Artigos</button><button class="g" data-ct="sim">Simulador de julgamento</button></div><div id="cd"></div></section>
+<section id="carteira"><h2>Carteira de identidade</h2><p class="sub">Digite o número de registro de 6 dígitos.</p><div class="row"><div><input id="rq" inputmode="numeric" maxlength="6" placeholder="000000" aria-label="Número de registro"></div><button id="rb" style="margin-top:0">Consultar</button></div><div id="rr"></div></section>
+<section id="procurados"><h2>Procurados</h2><p class="sub">Foragidos da justiça de Metropolitana. Viu algum? Avise a polícia.</p><div id="wl"></div></section>
+<section id="empregos"><h2>Empregos e vagas</h2><p class="sub">Escolha uma vaga e candidate-se. É preciso ter carteira de identidade.</p><div id="ejl"></div>
+<div class="panel"><h3>Candidatar-se</h3><label for="een">Seu nick</label><input id="een" maxlength="40"><label for="eer">Nº da carteira de identidade</label><input id="eer" inputmode="numeric" maxlength="6"><label for="eev">Vaga</label><select id="eev"></select><label for="eem">Por que você quer a vaga?</label><textarea id="eem" maxlength="400"></textarea><button id="eeb">Enviar candidatura</button><p id="eex" class="meta" role="status"></p></div>
+<div class="panel"><h3>Acompanhar candidatura</h3><div class="row"><div><input id="eqn" placeholder="Seu nick" aria-label="Seu nick"></div><button id="eqb" style="margin-top:0">Ver status</button></div><div id="eqo"></div></div></section>
+<section id="eventos"><h2>Eventos</h2><p class="sub">Calendário da cidade.</p><div id="evl"></div></section>
+<section id="equipe"><h2>Equipe</h2><p class="sub">Quem cuida de Metropolitana RP.</p><div id="eql"></div></section>
+<section id="painel"><div id="pn"></div></section>
+
+</main>
+<footer>Metropolitana RP é uma cidade de roleplay no Emergency Hamburg. Conteúdo fictício.</footer>
+
+<script>
+var API=false,AKEY="",DISCORD="https://discord.gg/zQkhfknMW",JOGO="https://www.roblox.com",PIN="metro2026",DEMO=true,K="metro_rp_db",adm=false,tm=null,keep=false;
+var SEED={proc:[],news:[],pen:[],msg:[],chat:[],cid:[],wanted:[],jobs:[],cand:[],ev:[],team:[]};
+function ld(){try{var r=localStorage.getItem(K);if(r)return JSON.parse(r)}catch(e){}return JSON.parse(JSON.stringify(SEED))}
+var DB=ld();DB.chat=DB.chat||[];DB.msg=DB.msg||[];DB.cid=DB.cid||JSON.parse(JSON.stringify(SEED.cid));["wanted","jobs","cand","ev","team"].forEach(function(k){DB[k]=DB[k]||JSON.parse(JSON.stringify(SEED[k]))});function sv(){try{localStorage.setItem(K,JSON.stringify(DB))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function E(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fd(s){var p=(s||"").split("-");return p.length==3?p[2]+"/"+p[1]+"/"+p[0]:E(s)}
+function today(){return new Date().toISOString().slice(0,10)}
+
+/* Folha do processo */
+var FUND={"Criminal":"Trata-se de procedimento instaurado para apurar conduta que, em tese, viola o Código de Conduta e as leis de convivência de Metropolitana RP.","Cível":"Trata-se de demanda para solução de conflito entre jogadores, envolvendo bens, acordos ou prejuízos dentro da cidade.","Trânsito":"Trata-se de procedimento para análise de infração às normas de trânsito vigentes em Metropolitana RP.","Administrativo":"Trata-se de procedimento administrativo para análise de ato, pedido ou conduta no âmbito da administração da cidade."};
+var GRV={"Leve":"conduta de baixa lesividade, comportando advertência ou prisão de curta duração","Média":"conduta de lesividade moderada, comportando prisão de duração moderada ou banimento temporário","Grave":"conduta de elevada lesividade, comportando prisão prolongada ou banimento"};
+function sheet(p){
+var cl=p.sit==="Sentenciado"?"r":p.sit==="Arquivado"?"ok":"";
+var fatos=(p.fatos||"").split("\n").filter(Boolean).map(function(x){return"<p>"+E(x)+"</p>"}).join("");
+var pr=(p.provas&&p.provas.length)?"Foram juntados aos autos: "+p.provas.map(E).join(", ")+". Os elementos foram analisados pela administração e integram o presente processo.":"Não foram juntadas provas até o momento.";
+var rc=p.arts&&p.arts.length?calc(p.arts,p.grau,p.mods||{}):null,dtx=p.decisao||(rc?decText(rc):"");var dec=p.sit==="Sentenciado"&&dtx?"<p><b>Dispositivo:</b> "+E(dtx)+"</p><p>Publique-se, registre-se e cumpra-se.</p>":p.sit==="Arquivado"?"<p>Processo arquivado. "+E(p.decisao||"")+"</p>":"<p>Decisão pendente. O processo segue em tramitação e será atualizado conforme o andamento.</p>";
+return '<article class="doc"><h3>METROPOLITANA RP<br>PODER JUDICIÁRIO · VARA '+E(p.tipo).toUpperCase()+'</h3><div class="n">Nº '+E(p.n)+'</div><div class="st"><span class="tag '+cl+'">'+E(p.sit)+'</span></div>'
++'<dl><dt>Autor</dt><dd>'+E(p.autor)+'</dd><dt>Réu / Requerido</dt><dd>'+E(p.reu||"Não informado")+'</dd><dt>Data dos fatos</dt><dd>'+fd(p.data)+'</dd><dt>Local</dt><dd>'+E(p.local||"Não informado")+'</dd><dt>Autuação</dt><dd>'+fd(p.aberto)+'</dd><dt>Magistrado</dt><dd>'+E(p.juiz||"A designar")+'</dd></dl>'
++'<h4>I – DOS FATOS</h4>'+fatos+'<h4>II – DAS PROVAS</h4><p>'+pr+'</p>'
++'<h4>III – DO ENQUADRAMENTO</h4><p>'+(FUND[p.tipo]||"")+' Considerando a gravidade <b>'+E(p.grav).toLowerCase()+'</b> dos fatos, entende-se tratar de '+(GRV[p.grav]||"")+'.</p>'
++(rc?'<p>Enquadramento legal: '+rc.ln.map(E).join('; ')+'.</p>':'')+'<h4>IV – DA DECISÃO</h4>'+dec
++'<h4>V – DO ANDAMENTO</h4><ol>'+(p.mov||[]).slice().reverse().map(function(m){return"<li><b>"+fd(m.d)+"</b> — "+E(m.t)+"</li>"}).join("")+'</ol>'
++'<div class="sig">Metropolitana RP, '+fd(today())+'.<br>'+E(p.juiz||"Secretaria Judiciária")+'</div></article>'}
+function findProc(n){return DB.proc.filter(function(p){return p.n===n})[0]}
+function consulta(n,t){
+n=(n||"").trim();var el=$("pr");location.hash="#processos";$("pq").value=n;
+if(!/^\d{6}$/.test(n)){el.innerHTML='<div class="panel">Digite exatamente 6 números.</div>';return}
+var p=findProc(n);el.innerHTML=p?sheet(p):'<div class="panel">Nenhum processo com o número '+E(n)+'. Confira os dígitos ou fale com a administração.</div>'}
+
+/* Jornal e vídeo */
+function newsCards(l,big){return l.length?l.map(function(a,i){var h=big&&i===0;return'<div class="panel'+(h?' hd':'')+'"><span class="tag r">'+E(a.cat||"Abuso")+'</span> <span class="meta">'+fd(a.data)+' · '+E(a.local)+'</span><h3 style="margin-top:8px">'+E(a.titulo)+'</h3>'+(h?'<p>'+E(a.desc.slice(0,170))+'…</p>':'')+'<button class="g" data-id="'+a.id+'">▶ Assistir reportagem</button></div>'}).join(""):'<div class="panel">Nenhuma reportagem publicada ainda.</div>'}
+function openNews(id){
+var a=DB.news.filter(function(x){return x.id==id})[0];if(!a)return;if(location.hash!=="#jornal"){keep=true;location.hash="#jornal"}
+var sc=(a.desc.match(/[^.!?]+[.!?]*/g)||[]).map(function(s){return s.trim()}).filter(Boolean);
+var fr=[{h:"PLANTÃO METRO NEWS",t:a.titulo}].concat(sc.map(function(s){return{h:"",t:s}})).concat([{h:"FIM DA REPORTAGEM",t:a.np?"Acompanhe o processo "+a.np+" na aba Processos.":"Siga o jornal para mais informações."}]),i=0;
+$("jl").innerHTML='<button class="g" id="vb" style="margin:0 0 10px">← Voltar</button><div class="tv"><div class="live"><u></u>AO VIVO · METRO NEWS</div><div class="cn" id="cn2"></div><div class="ct"><div class="ch" id="ch"></div><div class="cap" id="cap"></div></div><div class="lt">'+E(a.local)+'</div><div class="bar"><i id="pb2"></i></div><div class="tk"><span>ÚLTIMA HORA · '+E(a.local)+' · Envolvidos: '+E(a.env)+' · Metropolitana RP</span></div></div>'
++'<div class="row"><button id="pp">Pausar</button><button class="g" id="rs">Reiniciar</button>'+(a.np&&findProc(a.np)?'<button class="g" data-n="'+E(a.np)+'">Ver processo</button>':'')+'</div>'
++'<div class="panel" style="margin-top:12px"><span class="tag r">'+E(a.cat||"Abuso")+'</span><h3 style="margin-top:8px">'+E(a.titulo)+'</h3><p class="meta">'+fd(a.data)+' · Envolvidos: '+E(a.env)+'</p><p>'+E(a.desc)+'</p></div>';
+$("vb").onclick=function(){clearInterval(tm);tm=null;jl()};
+function show(){var c=$("cap");c.style.animation="none";c.offsetWidth;c.style.animation="";c.textContent=fr[i].t;$("ch").textContent=fr[i].h;$("cn2").textContent="CENA "+(i+1)+"/"+fr.length;$("pb2").style.width=((i+1)/fr.length*100)+"%"}
+function go(){clearInterval(tm);$("pp").textContent="Pausar";show();tm=setInterval(function(){if(i<fr.length-1){i++;show()}else{clearInterval(tm);tm=null;$("pp").textContent="Reiniciar"}},4200)}
+$("pp").onclick=function(){if(tm){clearInterval(tm);tm=null;$("pp").textContent="Continuar"}else{if(i>=fr.length-1)i=0;go()}};
+$("rs").onclick=function(){i=0;go()};go()}
+function jl(){$("jl").innerHTML=newsCards(DB.news.slice().reverse(),true)}
+
+/* Penalidades */
+function pen(q){
+q=(q||"").toLowerCase();var cnt={};
+var all=DB.pen.map(function(p){var k=p.nick.toLowerCase(),o=0;if(p.n){cnt[k]=(cnt[k]||0)+1;o=cnt[k]}return{p:p,o:o}});
+var l=all.filter(function(x){return(x.p.nick+" "+x.p.inf).toLowerCase().indexOf(q)>-1}).reverse();
+$("pt").innerHTML=l.length?l.map(function(x){var p=x.p;return"<tr><td><b>"+E(p.nick)+"</b></td><td>"+E(p.inf)+(p.info?'<div class="meta">'+E(p.info)+"</div>":"")+"</td><td>"+E(p.pena)+"</td><td>"+fd(p.data)+"</td><td>"+(p.n?'<a class="lk" data-n="'+E(p.n)+'">'+E(p.n)+"</a><div class=\"meta\">"+x.o+"º processo</div>":"—")+"</td><td>"+sit(p)+"</td></tr>"}).join(""):'<tr><td colspan="6">Nenhum registro encontrado.</td></tr>'}
+
+/* Atendimento (chat) */
+var NK="metro_nick",mo=false;
+var BOT={"Como consulto meu processo?":"Abra a aba Processos e digite os 6 números informados pela administração.","Como contestar uma penalidade?":"Envie aqui o número do processo e explique o motivo. A administração analisa e responde.","Quanto tempo dura uma prisão?":"Depende da gravidade (leve, média ou grave). O tempo aparece na folha do processo e na tabela de penalidades.","Quero falar com a administração":"Escreva sua mensagem abaixo. Um atendente responde por aqui."};
+function cnick(){try{return localStorage.getItem(NK)||""}catch(e){return ""}}
+function cmsg(n,w,t){DB.chat.push({nick:n,who:w,txt:t,t:new Date().toTimeString().slice(0,5)});sv()}
+function bub(m){var l=m.who==="v"?"Você":m.who==="a"?"Administração":"Atendimento";return'<div class="bb '+m.who+'"><small>'+l+' · '+E(m.t)+'</small>'+E(m.txt)+'</div>'}
+function botSay(n,t){setTimeout(function(){cmsg(n,"b",t);if(location.hash==="#contato")chat()},700)}
+function chat(){
+var n=cnick(),el=$("ct");
+if(!n){el.innerHTML='<div class="panel"><label for="cn">Seu nick no Roblox</label><input id="cn" maxlength="40"><button id="cj">Iniciar conversa</button></div>';
+$("cj").onclick=function(){var v=$("cn").value.trim();if(!v)return;try{localStorage.setItem(NK,v)}catch(e){}cmsg(v,"b","Olá, "+v+"! Sou o atendimento da Metropolitana RP. Escolha uma pergunta ou escreva sua dúvida.");chat()};return}
+var log=DB.chat.filter(function(m){return m.nick.toLowerCase()===n.toLowerCase()});
+el.innerHTML='<div class="panel"><div class="meta">Conversando como <b>'+E(n)+'</b> · <a class="lk" id="cx">trocar nick</a>'+(API?' · suas mensagens são enviadas à administração':' · modo demonstração: a conversa fica só neste navegador')+'</div><div class="chat" id="cl" aria-live="polite">'+log.map(bub).join("")+'</div><div class="chips">'+Object.keys(BOT).map(function(q){return'<button class="g" data-q="'+E(q)+'">'+E(q)+'</button>'}).join("")+'</div><div class="row"><div><input id="ci" maxlength="400" placeholder="Escreva sua mensagem" aria-label="Mensagem"></div><button id="cs" style="margin-top:12px">Enviar</button></div></div>';
+var c=$("cl");c.scrollTop=c.scrollHeight;
+$("cx").onclick=function(){try{localStorage.removeItem(NK)}catch(e){}chat()};
+$("cs").onclick=send;$("ci").onkeydown=function(e){if(e.key==="Enter")send()}}
+function send(){var v=$("ci").value.trim(),n=cnick();if(!v)return;cmsg(n,"v",v);notify("chat",{"Nick":n,"Mensagem":v});botSay(n,API?"Mensagem enviada à administração. Para acompanhar a resposta, entre no nosso Discord.":"Recebi sua mensagem. Um atendente da administração responderá por aqui assim que possível.");chat()}
+function inbox(){var ns={};DB.chat.forEach(function(m){ns[m.nick.toLowerCase()]=m.nick});
+return Object.keys(ns).map(function(k){var nm=ns[k];return'<div class="panel"><h3>'+E(nm)+'</h3><div class="chat" style="height:auto;max-height:220px">'+DB.chat.filter(function(m){return m.nick.toLowerCase()===k}).slice(-8).map(bub).join("")+'</div><div class="row"><div><input maxlength="400" placeholder="Responder a '+E(nm)+'" aria-label="Resposta"></div><button data-rb="'+E(nm)+'" style="margin-top:12px">Responder</button></div></div>'}).join("")||'<p class="meta">Nenhuma conversa ainda.</p>'}
+
+/* Painel */
+function F(id,l,t){return'<label for="'+id+'">'+l+'</label>'+(t==="ta"?'<textarea id="'+id+'"></textarea>':'<input id="'+id+'" '+(t||"")+'>')}
+function pn(){
+var h=$("pn");
+if(!adm){h.innerHTML='<h2>Painel da administração</h2><div class="panel">'+F("pw","Senha","type=password")+'<button id="pl">Entrar</button><p id="pe" class="meta"></p></div>';
+$("pl").onclick=function(){var k=$("pw").value;if(API){fetch("/api/discord",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:"auth",key:k})}).then(function(r){if(r.ok){adm=true;AKEY=k;pn()}else $("pe").textContent="Senha incorreta."}).catch(function(){$("pe").textContent="Erro de conexão. Tente de novo."})}else if(k===PIN){adm=true;pn()}else $("pe").textContent="Senha incorreta."};return}
+h.innerHTML='<h2>Administração</h2><p class="sub">Somente você cria carteiras, processos e reportagens.</p><div class="tabs">'+[["proc","Processos"],["cid","Cidadãos"],["news","Jornal"],["pen","Penalidades"],["wanted","Procurados"],["jobs","Vagas"],["city","Cidade"],["chat","Chat"],["dados","Dados"]].map(function(x){return'<button class="g" data-at="'+x[0]+'">'+x[1]+'</button>'}).join("")+'</div>'
++'<details class="panel ad" data-t="proc" open open><summary><h3 style="display:inline">Novo processo</h3></summary>'
++'<div class="row"><div>'+F("an","Nº (6 dígitos)","inputmode=numeric maxlength=6")+'</div><button class="g" id="ag">Gerar</button></div>'
++'<label for="at">Tipo</label><select id="at"><option>Criminal</option><option>Cível</option><option>Trânsito</option><option>Administrativo</option></select>'
++F("aa","Autor (quem abriu)","maxlength=40")+F("ar","Réu / nick envolvido","maxlength=40")+F("ad","Data dos fatos","type=date")+F("al","Local dos fatos","maxlength=60")
++F("af","O que aconteceu (uma frase por linha)","ta")+F("ax","Artigos do Código Penal (ex.: 7, 17)","maxlength=60")+'<label for="ag3">Grau da pena</label><select id="ag3"><option>Médio</option><option>Mínimo</option><option>Máximo</option></select><div class="chk" id="mo"><label><input type="checkbox" value="reinc">Reincidente</label><label><input type="checkbox" value="arma">Uso de arma</label><label><input type="checkbox" value="conf">Confissão</label><label><input type="checkbox" value="tent">Tentativa</label></div>'
++'<label for="ag2">Gravidade</label><select id="ag2"><option>Leve</option><option>Média</option><option>Grave</option></select>'
++'<label>Provas</label><div class="chk" id="ap"><label><input type="checkbox" value="Vídeo">Vídeo</label><label><input type="checkbox" value="Print/captura">Print</label><label><input type="checkbox" value="Testemunha">Testemunha</label><label><input type="checkbox" value="Registros do servidor">Logs</label></div>'
++'<label for="as">Situação</label><select id="as"><option>Em análise</option><option>Em instrução</option><option>Audiência marcada</option><option>Sentenciado</option><option>Arquivado</option></select>'
++F("ae","Decisão manual (vazio = calcula pelos artigos)","ta")+F("aj","Magistrado","maxlength=40")+'<button id="asv">Criar processo</button><p id="am" class="meta" role="status"></p></details>'
++'<details class="panel ad" data-t="proc" open><summary><h3 style="display:inline">Novo andamento</h3></summary>'+F("mn","Nº do processo","inputmode=numeric maxlength=6")+F("mt","Movimentação","ta")
++'<label for="ms">Atualizar situação</label><select id="ms"><option value="">Manter</option><option>Em análise</option><option>Em instrução</option><option>Audiência marcada</option><option>Sentenciado</option><option>Arquivado</option></select><button id="msv">Registrar</button><p id="mm" class="meta"></p></details>'
++'<details class="panel ad" data-t="cid" open><summary><h3 style="display:inline">Nova carteira de identidade</h3></summary><div class="row"><div>'+F("cn0","Nº de registro (6 dígitos)","inputmode=numeric maxlength=6")+'</div><button class="g" id="cg">Gerar</button></div>'+F("cnm","Nome completo do personagem","maxlength=60")+F("cnk","Nick no Roblox","maxlength=40")+F("cdn","Data de nascimento","type=date")+'<label for="csx">Sexo</label><select id="csx"><option>Masculino</option><option>Feminino</option></select><label for="csg">Tipo sanguíneo</label><select id="csg"><option>O+</option><option>O-</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option></select>'+F("cnt","Naturalidade","maxlength=40")+'<label for="cpr">Profissão</label><select id="cpr"><option>Civil</option><option>Policial</option><option>Bombeiro</option><option>Paramédico</option><option>Governo</option><option>Empresário</option></select>'+F("cob","Observações","maxlength=80")+'<button id="csv">Emitir carteira</button><p id="cm2" class="meta" role="status"></p><h3 style="margin-top:14px">Carteiras emitidas</h3>'+(DB.cid.map(function(c){return'<p class="meta"><b>'+E(c.n)+'</b> · '+E(c.nome)+' ('+E(c.nick)+')</p>'}).join("")||'<p class="meta">Nenhuma ainda.</p>')+'</details>'
++'<details class="panel ad" data-t="news" open><summary><h3 style="display:inline">Nova reportagem (abuso)</h3></summary>'+F("nt","Título","maxlength=100")+F("nl","Local","maxlength=60")+F("ne","Envolvidos","maxlength=80")+'<label for="nc">Categoria</label><select id="nc"><option>Abuso</option><option>Ocorrência</option><option>Comunicado</option></select>'+F("np2","Processo relacionado (opcional, 6 dígitos)","inputmode=numeric maxlength=6")+F("nd","Descreva o que aconteceu (vira o vídeo, uma cena por frase)","ta")+'<button id="nsv">Publicar</button><p id="nm" class="meta"></p></details>'
++'<details class="panel ad" data-t="pen" open><summary><h3 style="display:inline">Nova penalidade</h3></summary>'+F("pk","Nick","maxlength=40")+F("pi","Infração","maxlength=80")+'<label for="pt2">Tipo de penalidade</label><select id="pt2"><option>Prisão</option><option>Banimento</option><option>Advertência</option></select><div class="row"><div>'+F("pd","Duração (número)","inputmode=numeric maxlength=4")+'</div><div><label for="pu">Unidade</label><select id="pu"><option>minutos</option><option>horas</option><option>dias</option><option>permanente</option></select></div></div>'+F("pf","Informações","ta")+F("pn2","Nº do processo (opcional, 6 dígitos)","inputmode=numeric maxlength=6")+'<button id="psv">Registrar</button><p id="pm" class="meta"></p></details>'
++admX()+'<details class="panel ad" data-t="chat" open'+(mo?' open':'')+'><summary><h3 style="display:inline">Atendimento (chat)</h3></summary>'+inbox()+'</details>'
++'<details class="panel ad" data-t="dados" open><summary><h3 style="display:inline">Dados (backup)</h3></summary><p class="meta">Copie para guardar ou colar em outro navegador.</p><textarea id="dj"></textarea><button id="de" class="g">Exportar</button> <button id="di">Importar</button><p id="dm" class="meta"></p><h3 style="margin-top:14px">Zerar o site</h3><p class="meta">Apaga processos, carteiras e tudo o que foi cadastrado neste navegador.</p><button class="g" id="z1">Zerar tudo</button><button id="z2" style="display:none">Sim, apagar tudo</button></details>';
+atab(cur);admB();
+$("cg").onclick=function(){$("cn0").value=String(Math.floor(100000+Math.random()*900000))};
+$("csv").onclick=function(){var n=$("cn0").value.trim(),m=$("cm2");
+if(!/^\d{6}$/.test(n)){m.textContent="O registro precisa ter 6 dígitos.";return}
+if(DB.cid.some(function(c){return c.n===n})){m.textContent="Esse registro já existe.";return}
+if(!$("cnm").value.trim()||!$("cnk").value.trim()||!$("cdn").value){m.textContent="Preencha nome, nick e nascimento.";return}
+var d=new Date(),v=new Date(d.getFullYear()+5,d.getMonth(),d.getDate()).toISOString().slice(0,10);
+DB.cid.push({n:n,nome:$("cnm").value.trim(),nick:$("cnk").value.trim(),nasc:$("cdn").value,sexo:$("csx").value,sang:$("csg").value,nat:$("cnt").value.trim(),prof:$("cpr").value,obs:$("cob").value.trim(),emi:today(),val:v});sv();m.textContent="Carteira "+n+" emitida. Consulte em Cidadania."};
+$("ag").onclick=function(){$("an").value=String(Math.floor(100000+Math.random()*900000))};
+$("asv").onclick=function(){var n=$("an").value.trim(),m=$("am");
+if(!/^\d{6}$/.test(n)){m.textContent="O número precisa ter 6 dígitos.";return}
+if(findProc(n)){m.textContent="Esse número já existe.";return}
+if(!$("aa").value.trim()||!$("af").value.trim()){m.textContent="Preencha autor e fatos.";return}
+var pv=[].slice.call($("ap").querySelectorAll("input:checked")).map(function(c){return c.value}),d=today();
+DB.proc.push({n:n,tipo:$("at").value,sit:$("as").value,grav:$("ag2").value,autor:$("aa").value.trim(),reu:$("ar").value.trim(),data:$("ad").value,local:$("al").value.trim(),fatos:$("af").value.trim(),arts:($("ax").value.match(/\d+/g)||[]).map(Number),grau:$("ag3").value,mods:modsOf($("mo")),provas:pv,decisao:$("ae").value.trim(),juiz:$("aj").value.trim(),aberto:d,mov:[{d:d,t:"Processo distribuído e autuado."}]});sv();m.textContent="Processo "+n+" criado. Consulte na aba Processos."};
+$("msv").onclick=function(){var p=findProc($("mn").value.trim()),m=$("mm");if(!p){m.textContent="Processo não encontrado.";return}if(!$("mt").value.trim()){m.textContent="Escreva a movimentação.";return}
+p.mov.push({d:today(),t:$("mt").value.trim()});if($("ms").value)p.sit=$("ms").value;sv();m.textContent="Andamento registrado."};
+$("nsv").onclick=function(){var m=$("nm");if(!$("nt").value.trim()||!$("nd").value.trim()){m.textContent="Preencha título e descrição.";return}
+DB.news.push({id:Date.now(),titulo:$("nt").value.trim(),data:today(),local:$("nl").value.trim()||"Metropolitana",env:$("ne").value.trim()||"Não informado",cat:$("nc").value,np:$("np2").value.trim(),desc:$("nd").value.trim()});sv();notify("news",{"Título":$("nt").value.trim(),"Local":$("nl").value.trim()||"Metropolitana","Categoria":$("nc").value},1);m.textContent="Reportagem publicada."};
+$("psv").onclick=function(){var m=$("pm"),n=$("pn2").value.trim();if(!$("pk").value.trim()||!$("pi").value.trim()){m.textContent="Preencha nick e infração.";return}
+if(n&&!/^\d{6}$/.test(n)){m.textContent="O número precisa ter 6 dígitos.";return}
+var t2=$("pt2").value,u2=$("pu").value,d2=$("pd").value.trim();
+if(t2!=="Advertência"&&u2!=="permanente"&&!/^\d+$/.test(d2)){m.textContent="Informe a duração só com números.";return}
+var pena=t2==="Advertência"?t2:t2+" · "+(u2==="permanente"?"permanente":d2+" "+u2);
+DB.pen.push({nick:$("pk").value.trim(),inf:$("pi").value.trim(),pena:pena,ms:t2==="Advertência"?0:u2==="permanente"?-1:(+d2)*{minutos:6e4,horas:36e5,dias:864e5}[u2],ts:Date.now(),info:$("pf").value.trim(),data:today(),n:n});sv();notify("penalty",{"Nick":$("pk").value.trim(),"Infração":$("pi").value.trim(),"Penalidade":pena,"Processo":n||"—"},1);m.textContent="Penalidade registrada."};
+$("z1").onclick=function(){$("z2").style.display="inline-block";this.style.display="none"};$("z2").onclick=function(){DB={proc:[],news:[],pen:[],msg:[],chat:[],cid:[],wanted:[],jobs:[],cand:[],ev:[],team:[]};sv();pn()};
+$("de").onclick=function(){$("dj").value=JSON.stringify(DB)};
+$("di").onclick=function(){try{var o=JSON.parse($("dj").value);if(!o.proc||!o.news||!o.pen)throw 0;DB=o;DB.msg=DB.msg||[];DB.chat=DB.chat||[];DB.cid=DB.cid||[];["wanted","jobs","cand","ev","team"].forEach(function(k){DB[k]=DB[k]||[]});sv();$("dm").textContent="Dados importados."}catch(e){$("dm").textContent="JSON inválido."}}}
+
+/* Código Penal */
+var CAPS=["Crimes contra a pessoa","Crimes contra o patrimônio","Armas e entorpecentes","Trânsito e fuga","Contra a administração","Regras do servidor"];
+var PEN=[[1,0,"Homicídio","Prisão",60,120,"Matar outro jogador com intenção e dentro do contexto de roleplay."],[2,0,"Agressão","Prisão",15,30,"Ferir outro cidadão sem justificativa."],[3,0,"Sequestro e cárcere","Prisão",40,80,"Privar alguém de liberdade contra a vontade."],[4,0,"Ameaça","Prisão",10,20,"Ameaçar gravemente um cidadão."],
+[5,1,"Furto","Prisão",15,30,"Subtrair bem alheio sem violência."],[6,1,"Roubo a cidadão","Prisão",25,50,"Subtrair bem mediante ameaça ou violência."],[7,1,"Roubo a estabelecimento ou banco","Prisão",40,90,"Assalto a lojas, bancos e joalherias."],[8,1,"Furto de veículo","Prisão",20,40,"Tomar veículo de terceiros sem autorização."],[9,1,"Dano e vandalismo","Prisão",10,20,"Destruir patrimônio público ou privado."],
+[10,2,"Porte ilegal de arma","Prisão",30,60,"Portar arma sem autorização da cidade."],[11,2,"Disparo em via pública","Prisão",20,40,"Efetuar disparos sem motivo de roleplay."],[12,2,"Tráfico de drogas","Prisão",50,100,"Vender ou distribuir entorpecentes."],[13,2,"Posse de entorpecentes","Prisão",15,30,"Portar drogas para uso."],
+[14,3,"Excesso de velocidade","Prisão",5,10,"Ultrapassar o limite da via."],[15,3,"Direção perigosa","Prisão",10,20,"Avançar sinal, andar na contramão ou colocar vidas em risco."],[16,3,"Dirigir sem habilitação","Prisão",10,25,"Conduzir veículo sem carteira válida."],[17,3,"Fuga da polícia","Prisão",15,35,"Fugir de abordagem ou ordem de parada."],
+[18,4,"Desacato","Prisão",10,20,"Desrespeitar agente da lei em serviço."],[19,4,"Falsa identidade","Prisão",15,30,"Usar nome ou documento que não é seu."],[20,4,"Obstrução de justiça","Prisão",20,40,"Atrapalhar investigação ou esconder provas."],[21,4,"Corrupção","Prisão",40,80,"Oferecer ou aceitar vantagem indevida de agente público."],
+[22,5,"RDM / VDM","Banimento",1,3,"Matar ou atropelar sem contexto de roleplay."],[23,5,"Abuso de bug","Banimento",7,30,"Explorar falhas do jogo em benefício próprio."],[24,5,"Uso de trapaças (cheats)","Banimento",0,0,"Usar programas externos para vantagem. Banimento permanente."],[25,5,"Ofensas e discriminação","Banimento",3,15,"Ofender, ameaçar de verdade ou discriminar jogadores."],[26,5,"FailRP","Advertência",0,0,"Agir de forma irreal para a situação. Advertência formal."]];
+var MODN={reinc:"reincidência (+50%)",arma:"uso de arma (+25%)",conf:"confissão (−25%)",tent:"tentativa (−1/3)"};
+function art(n){for(var i=0;i<PEN.length;i++)if(PEN[i][0]==n)return PEN[i]}
+function rng(a){return a[3]==="Advertência"?"Advertência":a[3]==="Banimento"&&!a[4]?"Banimento permanente":a[3]+" de "+a[4]+" a "+a[5]+(a[3]==="Prisão"?" minutos":" dias")}
+function modsOf(el){var o={};[].forEach.call(el.querySelectorAll("input:checked"),function(c){o[c.value]=true});return o}
+function calc(ns,g,m){m=m||{};var r={pr:0,bd:0,perm:false,adv:false,ln:[]};
+ns.forEach(function(n){var a=art(n);if(!a)return;var h="Art. "+n+"º – "+a[2]+": ";
+if(a[3]==="Advertência"){r.adv=true;r.ln.push(h+"advertência");return}
+if(a[3]==="Banimento"&&!a[4]){r.perm=true;r.ln.push(h+"banimento permanente");return}
+var v=g==="Mínimo"?a[4]:g==="Máximo"?a[5]:(a[4]+a[5])/2;
+if(m.tent)v*=2/3;if(m.reinc)v*=1.5;if(m.arma)v*=1.25;if(m.conf)v*=.75;
+if(a[3]==="Prisão"){v=Math.max(5,Math.round(v/5)*5);r.pr+=v;r.ln.push(h+"prisão de "+v+" min")}else{v=Math.max(1,Math.round(v));r.bd+=v;r.ln.push(h+"banimento de "+v+" dia(s)")}});return r}
+function decText(r){var p=[];if(r.pr)p.push("prisão de "+r.pr+" minutos");if(r.perm)p.push("banimento permanente");else if(r.bd)p.push("banimento de "+r.bd+" dia(s)");if(!p.length)return"Advertência formal.";return"Condenado à pena de "+p.join(" e ")+(r.adv?", além de advertência":"")+"."}
+var cmode="art",sim=[],T=[];
+function clearT(){T.forEach(clearTimeout);T=[]}
+function la(q){q=(q||"").toLowerCase();var h="";
+CAPS.forEach(function(c,ci){var l=PEN.filter(function(a){return a[1]===ci&&(a[2]+" "+a[6]).toLowerCase().indexOf(q)>-1});
+if(l.length)h+='<h3 style="color:var(--gold);margin:16px 0 8px">Capítulo '+(ci+1)+' – '+c+'</h3>'+l.map(function(a){return'<div class="panel"><h3>Art. '+a[0]+'º – '+E(a[2])+'</h3><span class="tag r">'+E(rng(a))+'</span><p>'+E(a[6])+'</p></div>'}).join("")});
+$("cl2").innerHTML=h||'<div class="panel">Nenhum artigo encontrado.</div>'}
+function chips(){$("sc").innerHTML=sim.length?sim.map(function(n){return'<button class="g" data-sr="'+n+'" style="margin:6px 6px 0 0;padding:5px 12px">Art. '+n+'º ✕</button>'}).join(""):'<p class="meta">Nenhum artigo adicionado.</p>'}
+function codigo(){var el=$("cd");[].forEach.call(document.querySelectorAll("[data-ct]"),function(b){b.classList.toggle("g",b.dataset.ct!==cmode)});
+if(cmode==="art"){el.innerHTML='<input id="cq" type="search" placeholder="Buscar artigo ou crime" aria-label="Buscar artigo"><div id="cl2"></div><div class="panel"><h3>Disposições gerais</h3><p>A pena varia entre mínimo, médio e máximo conforme a gravidade. Reincidência aumenta 50%. Uso de arma aumenta 25%. Confissão reduz 25%. Tentativa reduz um terço.</p></div>';$("cq").oninput=function(){la(this.value)};la("");return}
+el.innerHTML='<div class="panel"><h3>⚖ Simulador de julgamento</h3><p class="meta">Monte um caso e acompanhe a sentença sendo lida em sessão. Nada é registrado.</p>'+F("tn","Nome do acusado","maxlength=40")+'<label for="sa">Artigo</label><div class="row"><div><select id="sa">'+PEN.map(function(a){return'<option value="'+a[0]+'">Art. '+a[0]+'º – '+E(a[2])+'</option>'}).join("")+'</select></div><button class="g" id="sad" style="margin-top:0">Adicionar</button></div><div id="sc"></div><label for="sg">Grau da pena</label><select id="sg"><option>Médio</option><option>Mínimo</option><option>Máximo</option></select><div class="chk" id="sm"><label><input type="checkbox" value="reinc">Reincidente</label><label><input type="checkbox" value="arma">Uso de arma</label><label><input type="checkbox" value="conf">Confissão</label><label><input type="checkbox" value="tent">Tentativa</label></div><button id="sgo">Iniciar julgamento</button></div><div id="tl"></div>';
+chips();$("sad").onclick=function(){var n=+$("sa").value;if(sim.indexOf(n)<0)sim.push(n);chips()};$("sgo").onclick=julga}
+function julga(){clearT();var out=$("tl");out.innerHTML="";
+if(!sim.length){out.innerHTML='<div class="panel">Adicione ao menos um artigo.</div>';return}
+var nm=$("tn").value.trim()||"o acusado",m=modsOf($("sm")),r=calc(sim,$("sg").value,m),ms=Object.keys(m).map(function(k){return MODN[k]});
+var L=[["⚖ SESSÃO ABERTA","Vara Criminal de Metropolitana RP. Todos de pé para a entrada do magistrado."],["Relatório","O acusado "+nm+" responde pelos seguintes artigos do Código Penal: "+sim.map(function(n){return"Art. "+n+"º ("+art(n)[2]+")"}).join(", ")+"."],["Fundamentação",r.ln.join(". ")+"."],["Circunstâncias",ms.length?"Foram consideradas: "+ms.join(", ")+".":"Sem agravantes ou atenuantes."],["Dispositivo",decText(r)],["Encerramento","Nada mais havendo, declaro encerrada a sessão. Publique-se e cumpra-se."]];
+L.forEach(function(l,i){T.push(setTimeout(function(){var d=document.createElement("div");d.className="panel tl";d.innerHTML="<b>"+E(l[0])+"</b><p>"+E(l[1])+"</p>";out.appendChild(d);d.scrollIntoView({block:"nearest"})},i*1700))})}
+
+/* Carteira de identidade */
+function qr(s){var x=+s||1,o='<svg viewBox="0 0 17 17" width="84" height="84" aria-hidden="true"><rect width="17" height="17" fill="#fff"/>';
+for(var r=0;r<17;r++)for(var c=0;c<17;c++){x=(x*1103515245+12345)&2147483647;if((r<6&&c<6)||(r<6&&c>10)||(r>10&&c<6))continue;if((x>>16)&1)o+='<rect x="'+c+'" y="'+r+'" width="1" height="1" fill="#111"/>'}
+[[0,0],[11,0],[0,11]].forEach(function(p){o+='<rect x="'+p[0]+'" y="'+p[1]+'" width="6" height="6" fill="#111"/><rect x="'+(p[0]+1)+'" y="'+(p[1]+1)+'" width="4" height="4" fill="#fff"/><rect x="'+(p[0]+2)+'" y="'+(p[1]+2)+'" width="2" height="2" fill="#111"/>'});return o+'</svg>'}
+function idcard(c){
+var ini=c.nome.split(" ").filter(Boolean).slice(0,2).map(function(x){return x[0]}).join("").toUpperCase(),nk=c.nick.toLowerCase();
+var np=DB.proc.filter(function(p){return(p.reu||"").toLowerCase()===nk}).length,ne=DB.pen.filter(function(p){return p.nick.toLowerCase()===nk}).length;
+var m1=("IDMTR<<"+c.n+"<<"+c.nick.toUpperCase().replace(/[^A-Z0-9]/g,"<")).slice(0,30).padEnd(30,"<");
+var m2=c.nome.toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Z ]/g,"").trim().replace(/ +/g,"<<").slice(0,30).padEnd(30,"<");
+var ant=(!np&&!ne)?'<dd style="color:var(--ok)">Nada consta</dd>':'<dd style="color:var(--bad)">'+np+' processo(s) · '+ne+' penalidade(s)</dd>';
+return'<div class="idc"><div class="idh"><span>METROPOLITANA RP</span><span>IDENTIDADE · '+E(c.prof.toUpperCase())+'</span></div><div class="idb"><div class="ph">'+E(ini)+'</div><dl class="idf"><dt>Nome</dt><dd>'+E(c.nome)+'</dd><dt>Nick</dt><dd>'+E(c.nick)+'</dd><dt>Nascimento</dt><dd>'+fd(c.nasc)+'</dd><dt>Sexo</dt><dd>'+E(c.sexo)+'</dd><dt>Sangue</dt><dd>'+E(c.sang)+'</dd><dt>Naturalidade</dt><dd>'+E(c.nat||"Metropolitana")+'</dd></dl></div><div class="idn"><span class="chip"></span>Nº '+E(c.n)+'</div></div>'
++'<div class="idc"><div class="idh"><span>VERSO</span><span>VÁLIDA EM TODA A CIDADE</span></div><div class="idb"><div style="background:#fff;padding:4px;border-radius:6px;align-self:flex-start">'+qr(c.n)+'</div><dl class="idf"><dt>Emissão</dt><dd>'+fd(c.emi)+'</dd><dt>Validade</dt><dd>'+fd(c.val)+'</dd><dt>Profissão</dt><dd>'+E(c.prof)+'</dd><dt>Antecedentes</dt>'+ant+(c.obs?'<dt>Obs.</dt><dd>'+E(c.obs)+'</dd>':'')+'</dl></div><div class="mrz">'+m1+'<br>'+m2+'</div></div>'}
+function cart(n){n=(n||"").trim();$("rq").value=n;var el=$("rr");
+if(!/^\d{6}$/.test(n)){el.innerHTML='<div class="panel">Digite exatamente 6 números.</div>';return}
+var c=DB.cid.filter(function(x){return x.n===n})[0];el.innerHTML=c?idcard(c):'<div class="panel">Nenhuma carteira com o registro '+E(n)+'. Confira os números ou fale com a administração.</div>'}
+
+/* Painel da cidade */
+function pc(){$("pc").innerHTML=[[DB.proc.length,"Processos"],[DB.cid.length,"Cidadãos"],[DB.pen.length,"Penalidades"],[DB.wanted.filter(function(w){return w.status==="Procurado"}).length,"Procurados"],[DB.news.length,"Reportagens"]].map(function(x){return"<div><b>"+x[0]+"</b>"+x[1]+"</div>"}).join("");$("bd").href=DISCORD;$("bj").href=JOGO;
+var n=DB.ev.filter(function(e){return evTs(e)>=Date.now()}).sort(function(a,b){return evTs(a)-evTs(b)})[0];
+$("pe").innerHTML=n?'<div class="panel"><span class="tag">Próximo evento</span><h3 style="margin-top:8px">'+E(n.titulo)+'</h3><p class="meta">'+fd(n.data)+' · '+E(n.hora)+' · '+E(n.local)+'</p><p>Começa em <b data-end="'+evTs(n)+'" data-done="Começou">'+cd(evTs(n))+'</b></p></div>':""}
+function atab(t){cur=t;[].forEach.call(document.querySelectorAll(".ad"),function(d){d.style.display=d.dataset.t===t?"":"none"});[].forEach.call(document.querySelectorAll("[data-at]"),function(b){b.classList.toggle("g",b.dataset.at!==t)})}
+var cur="proc";
+
+/* Funções extras */
+function cd(e){var s=Math.max(0,Math.floor((e-Date.now())/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+"d ":"")+(h||d?h+"h ":"")+m+"min "+String(s%60).padStart(2,"0")+"s"}
+function sit(p){if(p.ms===-1)return'<span class="tag r">Permanente</span>';if(!p.ts||!(p.ms>0))return p.pena.indexOf("Advert")===0?"Advertida":"—";var e=p.ts+p.ms;return Date.now()>=e?'<span class="tag ok">Cumprida</span>':'<span class="tag r" data-end="'+e+'" data-done="Cumprida">'+cd(e)+'</span>'}
+setInterval(function(){[].forEach.call(document.querySelectorAll("[data-end]"),function(el){var e=+el.dataset.end;if(Date.now()>=e){el.textContent=el.dataset.done||"Encerrado";el.removeAttribute("data-end")}else el.textContent=cd(e)})},1000);
+function notify(t,d,a){if(!API)return;try{fetch("/api/discord",{method:"POST",headers:{"Content-Type":"application/json","x-admin-key":a?AKEY:""},body:JSON.stringify({type:t,data:d})}).catch(function(){})}catch(e){}}
+function evTs(e){return new Date(e.data+"T"+(e.hora||"00:00")).getTime()}
+function penTxt(a){return a&&a.length?decText(calc(a,"Médio",{})).replace(/^Condenado à pena de /,"").replace(/\.$/,""):"a definir"}
+function wl(){var wc=function(w){var ini=(w.nome||w.nick).split(/[ _]/).filter(Boolean).slice(0,2).map(function(x){return x[0]}).join("").toUpperCase(),ok=w.status!=="Procurado";return'<div class="panel" style="'+(ok?"opacity:.6":"")+'"><div class="idb" style="margin:0"><div class="ph" style="flex:0 0 70px;height:84px;font-size:1.4rem">'+E(ini)+'</div><div><h3>'+E(w.nick)+'</h3><span class="tag '+(ok?"ok":"r")+'">'+(ok?"Capturado":"Procurado · periculosidade "+E(w.perig))+'</span><p>'+E(w.motivo)+'</p><p class="meta">Pena prevista: '+E(penTxt(w.arts))+(w.info?' · '+E(w.info):'')+'</p></div></div></div>'};
+var a=DB.wanted.filter(function(w){return w.status==="Procurado"}),b=DB.wanted.filter(function(w){return w.status!=="Procurado"});
+$("wl").innerHTML=(a.map(wc).join("")||'<div class="panel">Nenhum procurado no momento.</div>')+(b.length?'<h3 style="color:var(--gold);margin:16px 0 8px">Capturados</h3>'+b.map(wc).join(""):"")}
+function emp(){$("ejl").innerHTML=DB.jobs.map(function(j){return'<div class="panel"><h3>'+E(j.titulo)+'</h3><span class="tag '+(j.vagas>0?"ok":"r")+'">'+(j.vagas>0?j.vagas+" vaga(s)":"Sem vagas")+'</span><p>'+E(j.desc)+'</p><p class="meta">Requisitos: '+E(j.req)+'</p>'+(j.vagas>0?'<button class="g" data-a="ap:'+j.id+'">Candidatar-se</button>':'')+'</div>'}).join("")||'<div class="panel">Nenhuma vaga aberta.</div>';
+$("eev").innerHTML=DB.jobs.filter(function(j){return j.vagas>0}).map(function(j){return'<option value="'+j.id+'">'+E(j.titulo)+'</option>'}).join("")}
+$("eeb").onclick=function(){var n=$("een").value.trim(),r=$("eer").value.trim(),m=$("eex"),c=DB.cid.filter(function(x){return x.n===r})[0],jb=DB.jobs.filter(function(j){return String(j.id)===$("eev").value})[0];
+if(!n||!r||!jb||!$("eem").value.trim()){m.textContent="Preencha todos os campos.";return}
+if(!c||c.nick.toLowerCase()!==n.toLowerCase()){m.textContent="O número da carteira não confere com o nick. Você precisa de uma carteira emitida pela administração.";return}
+if(DB.cand.some(function(x){return x.nick.toLowerCase()===n.toLowerCase()&&x.vaga===jb.titulo&&x.st==="Pendente"})){m.textContent="Você já tem uma candidatura pendente para essa vaga.";return}
+DB.cand.push({id:Date.now(),nick:c.nick,vaga:jb.titulo,msg:$("eem").value.trim(),st:"Pendente",data:today()});sv();notify("cand",{"Nick":c.nick,"Vaga":jb.titulo,"Motivo":$("eem").value.trim()});$("eem").value="";m.textContent="Candidatura enviada. Acompanhe o status abaixo."};
+$("eqb").onclick=function(){var n=$("eqn").value.trim().toLowerCase(),l=DB.cand.filter(function(c){return c.nick.toLowerCase()===n});
+$("eqo").innerHTML=!n?"":l.length?l.slice().reverse().map(function(c){return'<p><b>'+E(c.vaga)+'</b> · '+fd(c.data)+' <span class="tag '+(c.st==="Aprovada"?"ok":c.st==="Recusada"?"r":"")+'">'+c.st+'</span></p>'}).join(""):'<p class="meta">Nenhuma candidatura encontrada para esse nick.</p>'};
+function evs(){var now=Date.now(),l=DB.ev.slice().sort(function(a,b){return evTs(a)-evTs(b)}),up=l.filter(function(e){return evTs(e)>=now}),pa=l.filter(function(e){return evTs(e)<now}).reverse();
+$("evl").innerHTML=(up.map(function(e){var t=evTs(e);return'<div class="panel"><span class="tag">'+fd(e.data)+' · '+E(e.hora)+'</span><h3 style="margin-top:8px">'+E(e.titulo)+'</h3><p class="meta">Local: '+E(e.local)+'</p><p>'+E(e.desc)+'</p><p class="meta">Começa em <b data-end="'+t+'" data-done="Começou">'+cd(t)+'</b></p></div>'}).join("")||'<div class="panel">Nenhum evento marcado.</div>')+(pa.length?'<h3 style="color:var(--gold);margin:16px 0 8px">Já realizados</h3>'+pa.map(function(e){return'<p class="meta">'+fd(e.data)+' · '+E(e.titulo)+'</p>'}).join(""):"")}
+function eqp(){var g={};DB.team.forEach(function(m){(g[m.setor]=g[m.setor]||[]).push(m)});
+$("eql").innerHTML=Object.keys(g).map(function(k){return'<h3 style="color:var(--gold);margin:16px 0 8px">'+E(k)+'</h3>'+g[k].map(function(m){return'<div class="panel" style="padding:12px 16px"><b>'+E(m.nome)+'</b> <span class="tag">'+E(m.cargo)+'</span></div>'}).join("")}).join("")||'<div class="panel">Equipe ainda não cadastrada.</div>'}
+function admX(){var d=function(t,ti,b){return'<details class="panel ad" data-t="'+t+'" open><summary><h3 style="display:inline">'+ti+'</h3></summary>'+b+'</details>'},
+rm=function(txt,a,l){return'<p class="meta">'+txt+' <button class="g sm" data-a="'+a+'">'+(l||"Remover")+'</button></p>'};
+return d("wanted","Novo procurado",F("wn","Nick","maxlength=40")+F("wnm","Nome (opcional)","maxlength=60")+F("wm","Motivo","maxlength=120")+F("wa","Artigos (ex.: 7, 17)","maxlength=40")+'<label for="wp">Periculosidade</label><select id="wp"><option>Média</option><option>Baixa</option><option>Alta</option></select>'+F("wi","Última informação","maxlength=100")+'<button id="wsv">Cadastrar procurado</button><h3 style="margin-top:14px">Cadastrados</h3>'+(DB.wanted.map(function(w){return'<p class="meta"><b>'+E(w.nick)+'</b> · '+E(w.status)+' <button class="g sm" data-a="wc:'+w.id+'">'+(w.status==="Procurado"?"Marcar capturado":"Reabrir")+'</button><button class="g sm" data-a="wd:'+w.id+'">Remover</button></p>'}).join("")||'<p class="meta">Nenhum.</p>'))
++d("jobs","Vagas e candidaturas",F("ajt","Cargo / vaga","maxlength=40")+F("ajd","Descrição","maxlength=160")+F("ajr","Requisitos","maxlength=120")+F("ajv","Nº de vagas","inputmode=numeric maxlength=3")+'<button id="jsv">Criar vaga</button><h3 style="margin-top:14px">Vagas</h3>'+(DB.jobs.map(function(j){return rm('<b>'+E(j.titulo)+'</b> · '+j.vagas+' vaga(s)',"jd:"+j.id)}).join("")||'<p class="meta">Nenhuma.</p>')+'<h3 style="margin-top:14px">Candidaturas</h3>'+(DB.cand.slice().reverse().map(function(c){return'<p class="meta"><b>'+E(c.nick)+'</b> → '+E(c.vaga)+' · '+c.st+'<br>'+E(c.msg)+(c.st==="Pendente"?'<br><button class="g sm" data-a="ca:'+c.id+':Aprovada" style="margin:6px 6px 0 0">Aprovar</button><button class="g sm" data-a="ca:'+c.id+':Recusada" style="margin:6px 0 0">Recusar</button>':'')+'</p>'}).join("")||'<p class="meta">Nenhuma candidatura.</p>'))
++d("city","Eventos e equipe",F("aet","Título do evento","maxlength=60")+F("aed","Data","type=date")+F("aeh","Hora","type=time")+F("ael","Local","maxlength=60")+F("aex","Descrição","maxlength=160")+'<button id="esv">Criar evento</button>'+DB.ev.map(function(e){return rm(fd(e.data)+' · '+E(e.titulo),"ed:"+e.id)}).join("")+'<h3 style="margin-top:14px">Equipe</h3>'+F("atn","Nick","maxlength=40")+F("atc","Cargo","maxlength=40")+F("ats","Setor (ex.: Justiça)","maxlength=40")+'<button id="tsv">Adicionar à equipe</button>'+DB.team.map(function(m){return rm('<b>'+E(m.nome)+'</b> · '+E(m.cargo),"td:"+m.id)}).join(""))}
+function admB(){
+$("wsv").onclick=function(){var n=$("wn").value.trim();if(!n||!$("wm").value.trim())return;DB.wanted.push({id:Date.now(),nick:n,nome:$("wnm").value.trim(),motivo:$("wm").value.trim(),arts:($("wa").value.match(/\d+/g)||[]).map(Number),perig:$("wp").value,info:$("wi").value.trim(),status:"Procurado",data:today()});sv();notify("wanted",{"Nick":n,"Motivo":$("wm").value.trim(),"Periculosidade":$("wp").value},1);pn()};
+$("jsv").onclick=function(){if(!$("ajt").value.trim())return;DB.jobs.push({id:Date.now(),titulo:$("ajt").value.trim(),desc:$("ajd").value.trim(),req:$("ajr").value.trim()||"Carteira de identidade.",vagas:+$("ajv").value||1});sv();pn()};
+$("esv").onclick=function(){if(!$("aet").value.trim()||!$("aed").value)return;DB.ev.push({id:Date.now(),titulo:$("aet").value.trim(),data:$("aed").value,hora:$("aeh").value||"00:00",local:$("ael").value.trim()||"Metropolitana",desc:$("aex").value.trim()});sv();notify("event",{"Evento":$("aet").value.trim(),"Quando":fd($("aed").value)+" "+($("aeh").value||""),"Local":$("ael").value.trim()||"Metropolitana"},1);pn()};
+$("tsv").onclick=function(){if(!$("atn").value.trim())return;DB.team.push({id:Date.now(),nome:$("atn").value.trim(),cargo:$("atc").value.trim()||"Membro",setor:$("ats").value.trim()||"Geral"});sv();pn()}}
+function act(s){var p=s.split(":"),k=p[0],id=p[1];
+if(k==="ap"){$("eev").value=id;$("een").scrollIntoView({behavior:"smooth",block:"center"});$("een").focus();return}
+var f=function(l){return DB[l].filter(function(x){return String(x.id)!==id})};
+if(k==="wc")DB.wanted.forEach(function(w){if(String(w.id)===id)w.status=w.status==="Procurado"?"Capturado":"Procurado"});
+else if(k==="wd")DB.wanted=f("wanted");else if(k==="jd")DB.jobs=f("jobs");else if(k==="ed")DB.ev=f("ev");else if(k==="td")DB.team=f("team");
+else if(k==="ca")DB.cand.forEach(function(c){if(String(c.id)===id&&c.st==="Pendente"){c.st=p[2];if(p[2]==="Aprovada")DB.jobs.forEach(function(j){if(j.titulo===c.vaga&&j.vagas>0)j.vagas--})}});
+sv();pn()}
+
+/* Navegação */
+var V=["inicio","processos","codigo","penalidades","procurados","carteira","empregos","eventos","equipe","jornal","contato","painel"];
+var TOP=[["Início",["inicio"]],["Justiça",["processos","codigo","penalidades","procurados"]],["Cidadania",["carteira","empregos"]],["Cidade",["eventos","equipe"]],["Imprensa",["jornal"]],["Atendimento",["contato"]],["Administração",["painel"]]];
+var LB={inicio:"Início",processos:"Processos",codigo:"Código Penal",penalidades:"Penalidades",procurados:"Procurados",carteira:"Carteira",empregos:"Empregos",eventos:"Eventos",equipe:"Equipe",jornal:"Jornal",contato:"Chat",painel:"Painel"};
+function rota(){var h=location.hash.replace("#","");if(V.indexOf(h)<0)h="inicio";if(!keep){clearInterval(tm);tm=null}
+clearT();V.forEach(function(v){$(v).classList.toggle("on",v===h)});
+var tp=TOP.filter(function(t){return t[1].indexOf(h)>-1})[0];
+$("nav").innerHTML=TOP.map(function(t){return'<a href="#'+t[1][0]+'" class="'+(t===tp?"on":"")+'">'+t[0]+'</a>'}).join("");
+$("sub").hidden=tp[1].length<2;$("sub").innerHTML=tp[1].length<2?"":tp[1].map(function(r){return'<a href="#'+r+'" class="'+(r===h?"on":"")+'">'+LB[r]+'</a>'}).join("");
+if(h==="inicio"){$("hn").innerHTML=newsCards(DB.news.slice(-2).reverse());pc()}if(h==="codigo")codigo();if(h==="procurados")wl();if(h==="empregos")emp();if(h==="eventos")evs();if(h==="equipe")eqp();
+$("ed").textContent="Edição de "+fd(today())+" · Reportagens e ocorrências da cidade";if(h==="contato")chat();if(h==="jornal"&&!keep)jl();keep=false;if(h==="penalidades")pen($("sq").value);if(h==="painel")pn();window.scrollTo(0,0)}
+document.addEventListener("click",function(e){var t=e.target;
+if(t.dataset&&t.dataset.id)openNews(t.dataset.id);if(t.dataset&&t.dataset.n)consulta(t.dataset.n);
+if(t.dataset&&t.dataset.ct){cmode=t.dataset.ct;codigo()}
+if(t.dataset&&t.dataset.sr){sim=sim.filter(function(n){return n!=t.dataset.sr});chips()}
+if(t.dataset&&t.dataset.at)atab(t.dataset.at);
+if(t.dataset&&t.dataset.a)act(t.dataset.a);
+if(t.dataset&&t.dataset.q){var n=cnick(),q=t.dataset.q;cmsg(n,"v",q);botSay(n,BOT[q]);chat()}
+if(t.dataset&&t.dataset.rb){var i=t.parentNode.querySelector("input"),v=i.value.trim();if(v){cmsg(t.dataset.rb,"a",v);mo=true;pn()}}});
+$("hb").onclick=function(){consulta($("hq").value)};$("pb").onclick=function(){consulta($("pq").value)};
+$("pq").onkeydown=function(e){if(e.key==="Enter")consulta(this.value)};
+$("sq").oninput=function(){pen(this.value)};
+$("rb").onclick=function(){cart($("rq").value)};$("rq").onkeydown=function(e){if(e.key==="Enter")cart(this.value)};
+try{fetch("/api/discord").then(function(r){return r.json()}).then(function(j){API=!!j.ok}).catch(function(){})}catch(e){}
+window.addEventListener("hashchange",rota);rota();
+</script>
+</body>
+</html>
